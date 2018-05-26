@@ -1,4 +1,3 @@
-<h1 class="graf graf--h1">39+ mẫu ví da nam nữ handmade khắc tên, khắc chữ, khắc hình Leorno</h1>
 <h2 class="graf graf--h2"><strong class="markup--strong markup--h2-strong">Ví da handmade khắc tên theo yêu cầu</strong> là sản phẩm được ưa chuộng trong thời gian gần đây bởi tính độc đáo của nó.</h2>
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/800/0*zODOkuZsrk7oOJPB." data-image-id="0*zODOkuZsrk7oOJPB." data-width="744" data-height="400" /></figure>
 <p class="graf graf--p">Tặng ví cho bạn trai, bạn gái là món quà chưa-bao-giờ lỗi mốt. Vì người nhận luôn mang chúng bên mình cùng thông điệp bạn muốn nhắn nhủ.</p>
