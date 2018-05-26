@@ -86,8 +86,7 @@
 
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/800/1*Vq7jY9peZ930EWiyO8QdaA.jpeg" data-image-id="1*Vq7jY9peZ930EWiyO8QdaA.jpeg" data-width="900" data-height="600" /></figure>
 <p class="graf graf--p"><em class="markup--em markup--p-em">Nên khắc chữ gì lên ví</em> nếu người nhận thích tiếng nước ngoài hơn? Nếu muốn khắc tiếng Hàn hay Nhật, Trung,… thì sao? Bạn cứ việc lên ý tưởng, mọi chuyện còn lại, để Leorno lo.</p>
-
-<figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/800/1*pt63CIsux5bM56tlS_ETKg.jpeg" data-image-id="1*pt63CIsux5bM56tlS_ETKg.jpeg" data-width="900" data-height="600" /></figure>
+Xem thêm: <a href="https://www.quora.com/profile/Leorno-Leather/Bai-viet/Nen-khac-chu-gi-len-vi-da-bo-khac-ten">Nên khắc chữ gì lên ví da bò khắc tên đẹp, giá rẻ</a><img class="graf-image" src="https://cdn-images-1.medium.com/max/800/1*pt63CIsux5bM56tlS_ETKg.jpeg" data-image-id="1*pt63CIsux5bM56tlS_ETKg.jpeg" data-width="900" data-height="600" />
 <p class="graf graf--p">Thêm một đôi <em class="markup--em markup--p-em">ví cặp handmade</em> nữa. Khắc hình cưới, dù đã mười năm rồi mà vẫn còn tình “bể bình” luôn nè! Người có đôi có cặp, thì ví cũng phải có cho giống nhau chứ!</p>
 
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/800/1*Gu04zKYLEEKGy814lacytA.jpeg" data-image-id="1*Gu04zKYLEEKGy814lacytA.jpeg" data-width="900" data-height="600" /></figure>
