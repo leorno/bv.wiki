@@ -86,7 +86,7 @@
 
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/800/1*Vq7jY9peZ930EWiyO8QdaA.jpeg" data-image-id="1*Vq7jY9peZ930EWiyO8QdaA.jpeg" data-width="900" data-height="600" /></figure>
 <p class="graf graf--p"><em class="markup--em markup--p-em">Nên khắc chữ gì lên ví</em> nếu người nhận thích tiếng nước ngoài hơn? Nếu muốn khắc tiếng Hàn hay Nhật, Trung,… thì sao? Bạn cứ việc lên ý tưởng, mọi chuyện còn lại, để Leorno lo.</p>
-Xem thêm: <a href="https://www.quora.com/profile/Leorno-Leather/Bai-viet/Nen-khac-chu-gi-len-vi-da-bo-khac-ten">Nên khắc chữ gì lên ví da bò khắc tên đẹp, giá rẻ</a><img class="graf-image" src="https://cdn-images-1.medium.com/max/800/1*pt63CIsux5bM56tlS_ETKg.jpeg" data-image-id="1*pt63CIsux5bM56tlS_ETKg.jpeg" data-width="900" data-height="600" />
+Xem thêm: <a href="https://goo.gl/2v5nfm">https://goo.gl/2v5nfm</a><img class="graf-image" src="https://cdn-images-1.medium.com/max/800/1*pt63CIsux5bM56tlS_ETKg.jpeg" data-image-id="1*pt63CIsux5bM56tlS_ETKg.jpeg" data-width="900" data-height="600" />
 <p class="graf graf--p">Thêm một đôi <em class="markup--em markup--p-em">ví cặp handmade</em> nữa. Khắc hình cưới, dù đã mười năm rồi mà vẫn còn tình “bể bình” luôn nè! Người có đôi có cặp, thì ví cũng phải có cho giống nhau chứ!</p>
 
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/800/1*Gu04zKYLEEKGy814lacytA.jpeg" data-image-id="1*Gu04zKYLEEKGy814lacytA.jpeg" data-width="900" data-height="600" /></figure>
@@ -96,7 +96,7 @@ Xem thêm: <a href="https://www.quora.com/profile/Leorno-Leather/Bai-viet/Nen-kh
 <p class="graf graf--p">Hoặc đôi khi chỉ cần khắc tên và ngày sinh là được. <em class="markup--em markup--p-em">Ví khắc tên</em> như thế này vừa đơn giản, vừa sang trọng đúng không? Hợp cho người đứng tuổi, chững chạc.</p>
 
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/800/1*BtVV6Zq4yCfhakifkpPFWQ.jpeg" data-image-id="1*BtVV6Zq4yCfhakifkpPFWQ.jpeg" data-width="900" data-height="600" /></figure>
-<p class="graf graf--p">Một chiếc <em class="markup--em markup--p-em"><a href="https://www.youtube.com/watch?v=6fBhoT3wtlI">ví da khắc tên</a> tại Hà Nội</em>. Bạn đã đặt ví kèm móc khóa cho đủ bộ tặng chồng mình. Con hổ nhìn rất nét, rất có thần phải không?</p>
+<p class="graf graf--p">Một chiếc <em class="markup--em markup--p-em"><a href="https://www.youtube.com/watch?v=6fBhoT3wtlI">Ví da handmade nam nữ khắc tên, chữ, hình Leorno (khắc theo yêu cầu)</a> tại Hà Nội</em>. Bạn đã đặt ví kèm móc khóa cho đủ bộ tặng chồng mình. Con hổ nhìn rất nét, rất có thần phải không?</p>
 
 <figure class="graf graf--figure"><img class="graf-image" src="https://cdn-images-1.medium.com/max/800/1*uTuYJRIsn7wrw6JqH1LM_g.jpeg" data-image-id="1*uTuYJRIsn7wrw6JqH1LM_g.jpeg" data-width="900" data-height="600" /></figure>
 <p class="graf graf--p">Bóp khắc hình người nước ngoài như đã nói ở trên, đang rất được ưa chuộng. Bảo đảm người nhận sẽ ngạc nhiên, bất ngờ và thích thú đấy.</p>
