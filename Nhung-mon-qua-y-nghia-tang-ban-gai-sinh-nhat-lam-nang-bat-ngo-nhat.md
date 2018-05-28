@@ -12,8 +12,8 @@
 <span style="font-size: 12pt;">Đây sẽ là món quà sinh nhật cực ý nghĩa mà chàng có thể làm tặng nàng. Bởi đó là một cuốn sổ kỷ niệm cho chính tay chàng trai làm. Lưu lại những khoảnh khắc và kỷ niệm đầy ngọt ngào của bạn và cô ấy.</span>
 
 <span style="font-size: 12pt;">Bạn đừng quên dưới mỗi tấm ảnh ghi lại thời gian, địa điểm diễn ra khoảnh khắc ấy nhé. Món quà sẽ trở nên đặc biệt hơn nếu chàng là người tự tay làm sổ, dán ảnh viết những dòng chữ ngọt ngào gửi tặng đối phương.</span>
-<p style="text-align: center;"><span style="font-size: 12pt;"><img class="aligncenter size-full wp-image-42045" src="https://leorno.com/wp-content/uploads/2018/05/mui-ten-cam.gif" alt="" width="50" height="56" /><strong>Xem thêm bài viết để lấy điểm tuyệt đối với nàng: <a href="https://goo.gl/LskzR5">Con gái thích quà gì trong ngày sinh nhật</a>?</strong></span></p>
 
+<span style="font-size: 12pt;"><strong>Xem thêm bài viết để lấy điểm tuyệt đối với nàng: <a href="https://goo.gl/LskzR5">Con gái thích quà gì trong ngày sinh nhật</a>?</strong></span>
 <h2><span style="font-size: 12pt; color: #ff6600;"><strong>Những món quà ý nghĩa tặng bạn gái sinh nhật – nước hoa</strong></span></h2>
 <span style="font-size: 12pt;">Bởi mỗi cô gái đều mang một mùi hương đặc trưng thể hiện cá tính của bản thân. Do đó, mỗi cô gái đều sở hữu một lọ nước hoa giúp tạo hương thơm thật ngọt ngào.</span>
 
@@ -31,9 +31,7 @@
 <h2><span style="font-size: 12pt; color: #ff6600;"><strong>Những món quà ý nghĩa tặng bạn gái sinh nhật – Một bó hoa hồng đỏ</strong></span></h2>
 <span style="font-size: 12pt;"><strong> </strong></span>
 
-[caption id="attachment_40308" align="aligncenter" width="500"]<img class="size-medium wp-image-40308" src="https://leorno.com/wp-content/uploads/2018/01/Quà-sinh-nhật-cho-bạn-gái-ý-nghĩa-mà-rẻ-1-1-500x340.jpg" alt="Những món quà ý nghĩa tặng bạn gái sinh nhật" width="500" height="340" /> <em><span style="font-size: 12pt;">           Những món quà ý nghĩa tặng bạn gái sinh nhật</span></em>[/caption]
-
-&nbsp;
+[caption id="attachment_40308" align="aligncenter" width="500"]<img class="size-medium wp-image-40308" src="https://leorno.com/wp-content/uploads/2018/01/Quà-sinh-nhật-cho-bạn-gái-ý-nghĩa-mà-rẻ-1-1-500x340.jpg" alt="Những món quà ý nghĩa tặng bạn gái sinh nhật" width="500" height="340" /> <em><span style="font-size: 12pt;">    </span></em>[/caption]
 
 <span style="font-size: 12pt;">Hoa hồng đỏ chính là biểu tượng của tình yêu. Vì vậy, khi bạn tặng quà sinh nhật cho bạn gái là một bó hồng đỏ, như thay lời muốn nói, gửi đến tình yêu dành cho cô ấy.</span>
 
