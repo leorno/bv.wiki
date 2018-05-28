@@ -2,7 +2,8 @@
 <h2><span style="font-size: 12pt; color: #ff6600;"><strong>Những món quà ý nghĩa tặng bạn gái sinh nhật – Đồng hồ</strong></span></h2>
 <span style="font-size: 12pt;"><strong> </strong></span>
 
-[caption id="attachment_40307" align="aligncenter" width="500"]<img class="size-medium wp-image-40307" src="https://leorno.com/wp-content/uploads/2018/01/Những-món-quà-ý-nghĩa-tặng-bạn-gái-sinh-nhật-500x500.jpg" alt="Những món quà ý nghĩa tặng bạn gái sinh nhật" width="500" height="500" /> <span style="font-size: 12pt;">                 <em> Những món quà ý nghĩa tặng bạn gái sinh nhật</em></span>[/caption]
+<img class="size-medium wp-image-40307" src="https://leorno.com/wp-content/uploads/2018/01/Những-món-quà-ý-nghĩa-tặng-bạn-gái-sinh-nhật-500x500.jpg" alt="Những món quà ý nghĩa tặng bạn gái sinh nhật" width="500" height="500" />
+<span style="font-size: 12pt;"></span>
 
 &nbsp;
 
