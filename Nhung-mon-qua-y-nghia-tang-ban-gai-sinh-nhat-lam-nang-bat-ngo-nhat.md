@@ -1,9 +1,9 @@
+<h1><strong><span style="font-size: 16pt; color: #ff6600;">Những món quà ý nghĩa tặng bạn gái sinh nhật làm nàng bất ngờ nhất</span></strong></h1>
 <span style="font-size: 12pt;">Quà tặng bạn gái sinh nhật là dịp để chàng thể hiện sự quan tâm đầy tinh tế và ngọt ngào cho những cô nàng của mình. Nếu chàng còn đang băn khoăn chưa biết chọn quà gì tặng nàng ngày sinh nhật. Thì hãy tham khảo ngay <strong>những món quà ý nghĩa tặng bạn gái sinh nhật</strong> ngay dưới đây nhé:</span>
 <h2><span style="font-size: 12pt; color: #ff6600;"><strong>Những món quà ý nghĩa tặng bạn gái sinh nhật – Đồng hồ</strong></span></h2>
 <span style="font-size: 12pt;"><strong> </strong></span>
 
-<img class="size-medium wp-image-40307" src="https://leorno.com/wp-content/uploads/2018/01/Những-món-quà-ý-nghĩa-tặng-bạn-gái-sinh-nhật-500x500.jpg" alt="Những món quà ý nghĩa tặng bạn gái sinh nhật" width="500" height="500" />
-<span style="font-size: 12pt;"></span>
+<img class="size-medium wp-image-40307 aligncenter" src="https://leorno.com/wp-content/uploads/2018/01/Những-món-quà-ý-nghĩa-tặng-bạn-gái-sinh-nhật-500x500.jpg" alt="Những món quà ý nghĩa tặng bạn gái sinh nhật" width="500" height="500" />
 
 &nbsp;
 
@@ -12,7 +12,7 @@
 <span style="font-size: 12pt;">Đây sẽ là món quà sinh nhật cực ý nghĩa mà chàng có thể làm tặng nàng. Bởi đó là một cuốn sổ kỷ niệm cho chính tay chàng trai làm. Lưu lại những khoảnh khắc và kỷ niệm đầy ngọt ngào của bạn và cô ấy.</span>
 
 <span style="font-size: 12pt;">Bạn đừng quên dưới mỗi tấm ảnh ghi lại thời gian, địa điểm diễn ra khoảnh khắc ấy nhé. Món quà sẽ trở nên đặc biệt hơn nếu chàng là người tự tay làm sổ, dán ảnh viết những dòng chữ ngọt ngào gửi tặng đối phương.</span>
-<p style="text-align: center;"><span style="font-size: 12pt;"><img class="aligncenter size-full wp-image-42045" src="https://leorno.com/wp-content/uploads/2018/05/mui-ten-cam.gif" alt="" width="50" height="56" /><strong>Để biết thêm các món quà handmade khác bạn có thể tham khảo</strong> <a href="https://leorno.com/cach-lam-do-handmade-tang-ban-gai/"><strong>cách làm đồ handmade tặng bạn gái độc đáo đậm chất "nam nhi" khiến nàng thích thú</strong></a></span></p>
+<p style="text-align: center;"><span style="font-size: 12pt;"><img class="aligncenter size-full wp-image-42045" src="https://leorno.com/wp-content/uploads/2018/05/mui-ten-cam.gif" alt="" width="50" height="56" /><strong>Xem thêm bài viết để lấy điểm tuyệt đối với nàng: <a href="https://goo.gl/LskzR5">Con gái thích quà gì trong ngày sinh nhật</a>?</strong></span></p>
 
 <h2><span style="font-size: 12pt; color: #ff6600;"><strong>Những món quà ý nghĩa tặng bạn gái sinh nhật – nước hoa</strong></span></h2>
 <span style="font-size: 12pt;">Bởi mỗi cô gái đều mang một mùi hương đặc trưng thể hiện cá tính của bản thân. Do đó, mỗi cô gái đều sở hữu một lọ nước hoa giúp tạo hương thơm thật ngọt ngào.</span>
@@ -23,9 +23,9 @@
 <h2><span style="font-size: 12pt; color: #ff6600;"><strong>Những món quà ý nghĩa tặng bạn gái sinh nhật – mỹ phẩm</strong></span></h2>
 <span style="font-size: 12pt;">Đây là món quà rất thiết thực với mỗi cô gái.</span>
 
-<span style="font-size: 12pt;">Vì cô nàng nào cũng thích mỹ phẩm dù là đồ trang điểm hay sản phẩm skincare đều rất khiến các cô nàng vui thích khi nhận được món quà này. chính vì mỹ phẩm mang đến nét tươi tắn và xinh đẹp cho các cô nàng. Nên các chàng trai không có lý do gì mà không <a href="https://medium.com/@leorno/tang-qua-sinh-nhat-cho-nguoi-yeu-nu-khien-nang-cam-dong-dd3f3f068fa3">tặng quà sinh nhật cho người yêu nữ</a> một bộ mỹ phẩm.</span>
+<span style="font-size: 12pt;">Vì cô nàng nào cũng thích mỹ phẩm dù là đồ trang điểm hay sản phẩm skincare đều rất khiến các cô nàng vui thích khi nhận được món quà này. chính vì mỹ phẩm mang đến nét tươi tắn và xinh đẹp cho các cô nàng. Nên các chàng trai không có lý do gì mà không chọn một bộ mỹ phẩm.</span>
 
-<span style="font-size: 12pt;">Với quà tặng sinh nhật là mỹ phẩm có rất nhiều lựa chọn cho các chàng trai. Bạn có thể chọn một thỏi son, một hộp phấn má hồng, hay một bộ skincare.</span>
+<span style="font-size: 12pt;">Với <a href="https://goo.gl/LLXM1N">quà sinh nhật cho bạn gái rẻ mà ý nghĩa</a> là mỹ phẩm có rất nhiều lựa chọn cho các chàng trai. Bạn có thể chọn một thỏi son, một hộp phấn má hồng, hay một bộ skincare.</span>
 
 <span style="font-size: 12pt;">Tuy nhiên, các chàng khi lựa chọn cần dựa vào quan sát, xem nàng hay dùng sản phẩm của hãng nào, cũng như lựa chọn mua sản phẩm ở những nơi có tiếng.</span>
 <h2><span style="font-size: 12pt; color: #ff6600;"><strong>Những món quà ý nghĩa tặng bạn gái sinh nhật – Một bó hoa hồng đỏ</strong></span></h2>
