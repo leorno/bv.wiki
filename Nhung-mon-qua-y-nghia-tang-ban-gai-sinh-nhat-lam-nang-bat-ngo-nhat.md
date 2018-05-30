@@ -25,7 +25,7 @@
 
 <span style="font-size: 12pt;">Vì cô nàng nào cũng thích mỹ phẩm dù là đồ trang điểm hay sản phẩm skincare đều rất khiến các cô nàng vui thích khi nhận được món quà này. chính vì mỹ phẩm mang đến nét tươi tắn và xinh đẹp cho các cô nàng. Nên các chàng trai không có lý do gì mà không chọn một bộ mỹ phẩm.</span>
 
-<span style="font-size: 12pt;">Với <a href="https://goo.gl/LLXM1N">quà sinh nhật cho bạn gái rẻ mà ý nghĩa</a> là mỹ phẩm có rất nhiều lựa chọn cho các chàng trai. Bạn có thể chọn một thỏi son, một hộp phấn má hồng, hay một bộ skincare.</span>
+<span style="font-size: 12pt;">Với <a href="https://goo.gl/JKgtLG">quà sinh nhật cho bạn gái rẻ mà ý nghĩa</a> là mỹ phẩm có rất nhiều lựa chọn cho các chàng trai. Bạn có thể chọn một thỏi son, một hộp phấn má hồng, hay một bộ skincare.</span>
 
 <span style="font-size: 12pt;">Tuy nhiên, các chàng khi lựa chọn cần dựa vào quan sát, xem nàng hay dùng sản phẩm của hãng nào, cũng như lựa chọn mua sản phẩm ở những nơi có tiếng.</span>
 <h2><span style="font-size: 12pt; color: #ff6600;"><strong>Những món quà ý nghĩa tặng bạn gái sinh nhật – Một bó hoa hồng đỏ</strong></span></h2>
