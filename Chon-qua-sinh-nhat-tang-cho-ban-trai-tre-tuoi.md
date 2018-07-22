@@ -18,7 +18,7 @@ Chắc chắn với bạn trai trẻ trung, các chàng trai còn thường th�
 
 Bạn có thể chọn quà tặng cho chàng là một bộ đồ chơi bóng mới, một trái bóng với chất lượng tốt. Hay quà tặng chàng là một chiếc ván trượt mới, một đôi giày có phần đế thật tốt để hỗ trợ cho việc thỏa sức trong niềm đam mê của chàng.
 
-<b>Xem thêm: <a href="https://steemit.com/leo/@tuanleorno/tang-qua-sinh-nhat-cho-nguoi-yeu-nam">https://steemit.com/leo/@tuanleorno/tang-qua-sinh-nhat-cho-nguoi-yeu-nam</a></b>
+<b>Xem thêm:</b> [https://steemit.com/leo/@tuanleorno/tang-qua-sinh-nhat-cho-nguoi-yeu-nam](https://steemit.com/leo/@tuanleorno/tang-qua-sinh-nhat-cho-nguoi-yeu-nam)
 
 Một món quà bạn có thể không bỏ qua trong dịp sinh nhật chàng lần này, chính là lựa chọn balo để làm quà tặng sinh nhật bạn trai. Bởi vì, dù chàng đang ở độ tuổi nào, chắc chắn balo cũng là một vật dụng mà phái nam nào cũng có trang bị cho mình. Balo là vật dụng rất cần thiết cho chàng đi học, đi du lịch, dạo phố, và rất rất nhiều tính năng tiện dụng của nhiều dòng balo khác nhau. Vì vậy, bạn hãy nghĩ đến việc tìm đến cửa hàng kinh doanh balo uy tín và chọn ra chiếc balo có thể hỗ trợ thật nhiều cho bạn trai của bạn trong các hoạt động mỗi ngày.
 
